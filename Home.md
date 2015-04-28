@@ -1,1 +1,0 @@
-Manual de Conexionado u uso de Linceduino
