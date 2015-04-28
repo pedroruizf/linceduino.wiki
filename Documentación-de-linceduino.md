@@ -9,7 +9,7 @@ Descripción de aplicaciones:
 * Gtkterm: grabador y visualizador de comunicaciones por puerto serie, puerto por el que manda y recibe datos nuestro emisor y receptor de radiofrecuencia.
 * KST: representador de datos en tiempo real a través de los datos recogidos en un fichero por Gtkterm.
 
-En nuestro arduino además debemos de agregar una librería para poder operar con nuestro lcd 20x4 (20 columnas 2 filas) de tipo I2C (sólo necesita 4 cables, 2 de alimentación y 2 de datos).
+En nuestro arduino además debemos de agregar una [librería](https://copy.com/7UgDyYrXebN3p6Am) para poder operar con nuestro lcd 20x4 (20 columnas 2 filas) de tipo I2C (sólo necesita 4 cables, 2 de alimentación y 2 de datos).
 
 **Hardware**
 
