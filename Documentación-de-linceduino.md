@@ -1,3 +1,4 @@
+![](https://copy.com/XqObYvHGaYYQtUhB)
 **Software**
 
 Antes de nada tener un ordenador con ubuntu instalado.
