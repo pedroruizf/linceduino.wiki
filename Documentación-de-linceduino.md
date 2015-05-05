@@ -9,6 +9,7 @@ Descripción de aplicaciones:
 * Arduino: software para programar nuestro arduino Mega.
 * Gtkterm: grabador y visualizador de comunicaciones por puerto serie, puerto por el que manda y recibe datos nuestro emisor y receptor de radiofrecuencia.
 * KST: representador de datos en tiempo real a través de los datos recogidos en un fichero por Gtkterm.
+
 Se muestran en los siguientes vídeos el funcionamiento de Gtkterm y Kst:
 * Vídeo 1.
 * Vídeo 2.
