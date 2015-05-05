@@ -12,7 +12,7 @@ Descripción de aplicaciones:
 
 Se muestran en los siguientes vídeos el funcionamiento de Gtkterm y Kst:
 * Vídeo 1.
-* Vídeo 2.
+* [Vídeo 2](https://youtu.be/JQcPb2iFT0I).
 
 En nuestro arduino además debemos de agregar una [librería](https://copy.com/7UgDyYrXebN3p6Am) para poder operar con nuestro lcd 20x4 (20 columnas 2 filas) de tipo I2C (sólo necesita 4 cables, 2 de alimentación y 2 de datos).
 Para poder insertar la librería debes descomprimir la carpeta comprimida y copiarla en la carpeta Arduino/libraries de tu carpeta personal.
