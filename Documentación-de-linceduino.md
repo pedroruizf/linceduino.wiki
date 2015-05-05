@@ -18,8 +18,9 @@ Para poder insertar la librería debes descomprimir la carpeta comprimida y copi
 Elementos físicos y conexionado: 
 * Arduino.
 * SD Shield.
-* Emisor de radiofrecuencia: rojo (5v), negro (gnd), amarillo (pin 17 RX2), verde (pin 16 TX2). Este emisor y receptor se puede configurar su funcionamiento con el software Mission PLanner de 3DR 
-`<iframe width="1366" height="768" src="https://www.youtube.com/embed/6pw-wmGCKVg" frameborder="0" allowfullscreen></iframe>`
+* Emisor de radiofrecuencia: rojo (5v), negro (gnd), amarillo (pin 17 RX2), verde (pin 16 TX2). Este emisor y receptor se pueden configurar en su funcionamiento con el software Mission PLanner de 3DR.
+Ver el [Vídeo](https://youtu.be/6pw-wmGCKVg). 
+
 * LCD I2C 20x4: GND (gnd), VCC (5v), SDA (pin 20), SCL (pin 21). 
 * Pulsador de marcha con resistencia de 10 K en serie: pata de pulsador a 5V, la otra a pin 19, resistencia una pata a pin 19 y la otra a GND.
 * Pulsador de paro con resistencia de 10 K en serie: pata de pulsador a 5V, la otra a pin 18, resistencia una pata a pin 18 y la otra a GND.
