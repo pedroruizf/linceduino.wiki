@@ -28,3 +28,4 @@ Ver el [Vídeo](https://youtu.be/6pw-wmGCKVg).
 * Pulsador de marcha con resistencia de 10 K en serie: pata de pulsador a 5V, la otra a pin 19, resistencia una pata a pin 19 y la otra a GND.
 * Pulsador de paro con resistencia de 10 K en serie: pata de pulsador a 5V, la otra a pin 18, resistencia una pata a pin 18 y la otra a GND.
 * Conmutador de grabación y resistencia de 10K: Conmutador común a pin 7, otra pata del conmutador a 5v, resistencia de 10 K a pin y la otra pata de la resistencia a GND.
+* Sensor magnético Hall: Negro a pin 2, marrón a 5V, azul a GND.
